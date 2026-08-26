@@ -1,0 +1,48 @@
+[
+  {
+    "id": "abc-college",
+    "name": "ABC College",
+    "type": "Education",
+    "exposure": "internet-facing",
+    "technologies": [
+      { "vendor": "Apache", "product": "HTTP Server", "version": "2.4.49" },
+      { "vendor": "WordPress", "product": "WordPress", "version": "5.8.2" },
+      { "vendor": "Oracle", "product": "MySQL", "version": "5.5.50" },
+      { "vendor": "OpenBSD", "product": "OpenSSH", "version": "7.6" }
+    ],
+    "services": [
+      { "name": "Student Portal", "importance": "critical" },
+      { "name": "Payment Portal", "importance": "high" }
+    ]
+  },
+  {
+    "id": "small-manufacturer",
+    "name": "Small Manufacturer",
+    "type": "Manufacturing",
+    "exposure": "mixed",
+    "technologies": [
+      { "vendor": "Microsoft", "product": "Windows Server", "version": "2019" },
+      { "vendor": "Microsoft", "product": "SQL Server", "version": "2019" },
+      { "vendor": "OpenBSD", "product": "OpenSSH", "version": "unknown" },
+      { "vendor": "Apache", "product": "HTTP Server", "version": "2.4.60" }
+    ],
+    "services": [
+      { "name": "ERP", "importance": "critical" },
+      { "name": "Production Monitoring", "importance": "medium" }
+    ]
+  },
+  {
+    "id": "small-office",
+    "name": "Small Office",
+    "type": "Professional Services",
+    "exposure": "internal",
+    "technologies": [
+      { "vendor": "Apache", "product": "HTTP Server", "version": "2.4.55" },
+      { "vendor": "OpenBSD", "product": "OpenSSH", "version": "8.3" },
+      { "vendor": "MySQL", "product": "MySQL", "version": "5.6.5" }
+    ],
+    "services": [
+      { "name": "Employee Portal", "importance": "medium" }
+    ]
+  }
+]

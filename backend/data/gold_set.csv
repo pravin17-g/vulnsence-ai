@@ -1,0 +1,7 @@
+profile_id,cve,expected_match_status,notes
+abc-college,CVE-2021-41773,AFFECTED,Apache 2.4.49 exactly matches the single-version affected range
+abc-college,CVE-2021-42013,AFFECTED,Apache 2.4.49 falls within 2.4.49-2.4.50
+small-manufacturer,CVE-2021-41773,NOT_AFFECTED,Apache 2.4.60 is newer than the affected range upper bound 2.4.51/2.4.55
+small-manufacturer,CVE-2023-25690,NOT_AFFECTED,Apache 2.4.60 is outside 2.4.0-2.4.55 (negative test case)
+small-manufacturer,CVE-2018-15473,NEEDS_VERIFICATION,OpenSSH version on this profile is unknown
+small-office,CVE-2023-38408,AFFECTED,OpenSSH 8.3 falls within 1.0-9.3
